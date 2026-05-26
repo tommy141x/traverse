@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Secrets / local environment
+.env
+.env.local
+.env.*.local
+
+# Framework-generated files (recreated by void on first run)
+.void/
+
+# Wrangler local state & D1 dev databases
+.wrangler/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# External API specs (not project source)
+gitea-spec.yaml

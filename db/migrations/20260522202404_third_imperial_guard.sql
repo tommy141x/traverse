@@ -1,0 +1,1 @@
+CREATE INDEX `comments_request_id_idx` ON `comments` (`request_id`);

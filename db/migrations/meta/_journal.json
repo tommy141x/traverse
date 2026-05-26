@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1779475875632,
+      "tag": "20260522185115_numerous_hellfire_club",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1779481444118,
+      "tag": "20260522202404_third_imperial_guard",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1779568000000,
+      "tag": "20260523000000_add_settings_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1779654400000,
+      "tag": "20260524000000_production_upgrade",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1779740800000,
+      "tag": "20260524120000_add_missing_indexes",
+      "breakpoints": true
+    }
+  ]
+}

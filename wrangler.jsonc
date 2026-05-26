@@ -1,0 +1,11 @@
+{
+  "name": "traverse",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "traverse",
+      "database_id": "<your-database-id>",
+      "preview_database_id": "local"
+    }
+  ]
+}

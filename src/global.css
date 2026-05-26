@@ -1,0 +1,136 @@
+@import "@unocss/reset/tailwind.css";
+
+@layer base {
+	:root {
+		/* ── Surfaces ── */
+		--background: 0 0% 5%;
+		--foreground: 0 0% 92%;
+
+		--card: 0 0% 8%;
+		--card-foreground: 0 0% 92%;
+
+		--popover: 0 0% 10%;
+		--popover-foreground: 0 0% 92%;
+
+		/* ── Brand ── */
+		--primary: 191 85% 50%;
+		--primary-foreground: 0 0% 100%;
+
+		/* ── Neutral fills ── */
+		--secondary: 0 0% 13%;
+		--secondary-foreground: 0 0% 92%;
+
+		--muted: 0 0% 13%;
+		--muted-foreground: 0 0% 52%;
+
+		--accent: 0 0% 19%;
+		--accent-foreground: 0 0% 92%;
+
+		/* ── Semantic ── */
+		--destructive: 0 72% 58%;
+		--destructive-foreground: 0 0% 100%;
+
+		--success: 142 71% 45%;
+		--success-foreground: 0 0% 100%;
+
+		--warning: 38 92% 50%;
+		--warning-foreground: 0 0% 100%;
+
+		/* ── Chrome ── */
+		--border: 0 0% 14%;
+		--input: 0 0% 16%;
+		--ring: 0 0% 60%;
+
+		/* ── Scale ── */
+		--radius: 0.5rem;
+		--font-sans: Inter;
+	}
+
+	.light {
+		--background: 0 0% 98%;
+		--foreground: 0 0% 9%;
+
+		--card: 0 0% 100%;
+		--card-foreground: 0 0% 9%;
+
+		--popover: 0 0% 100%;
+		--popover-foreground: 0 0% 9%;
+
+		--primary: 191 85% 36%;
+		--primary-foreground: 0 0% 100%;
+
+		--secondary: 0 0% 92%;
+		--secondary-foreground: 0 0% 9%;
+
+		--muted: 0 0% 92%;
+		--muted-foreground: 0 0% 47%;
+
+		--accent: 0 0% 92%;
+		--accent-foreground: 0 0% 9%;
+
+		--destructive: 0 84% 60%;
+		--destructive-foreground: 0 0% 100%;
+
+		--success: 142 71% 45%;
+		--success-foreground: 0 0% 100%;
+
+		--warning: 38 92% 50%;
+		--warning-foreground: 0 0% 100%;
+
+		--border: 0 0% 87%;
+		--input: 0 0% 87%;
+		--ring: 0 0% 30%;
+	}
+}
+
+@layer base {
+	* {
+		border-color: hsl(var(--border));
+	}
+
+	body {
+		background-color: hsl(var(--background));
+		color: hsl(var(--foreground));
+		font-family: var(--font-sans);
+		font-feature-settings: "rlig" 1, "calt" 1;
+		-webkit-font-smoothing: antialiased;
+		-moz-osx-font-smoothing: grayscale;
+	}
+
+	::-webkit-scrollbar { width: 6px; height: 6px; }
+	::-webkit-scrollbar-track { background: transparent; }
+	::-webkit-scrollbar-thumb { background: hsl(var(--muted-foreground) / 0.25); border-radius: 9999px; }
+	::-webkit-scrollbar-thumb:hover { background: hsl(var(--muted-foreground) / 0.45); }
+
+	::selection { background: hsl(var(--primary) / 0.25); color: hsl(var(--foreground)); }
+
+	@media (prefers-reduced-motion: reduce) {
+		*, *::before, *::after {
+			animation-duration: 0.01ms !important;
+			animation-iteration-count: 1 !important;
+			transition-duration: 0.01ms !important;
+		}
+	}
+}
+
+@layer components {
+	.input {
+		@apply flex w-full rounded-md border border-input bg-background px-3 py-2 text-sm
+           text-foreground ring-offset-background
+           placeholder:text-muted-foreground
+           hover:border-ring/50
+           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2
+           disabled:cursor-not-allowed disabled:opacity-50
+           transition-colors duration-150;
+	}
+
+	.sr-only {
+		position: absolute; width: 1px; height: 1px; padding: 0;
+		margin: -1px; overflow: hidden; clip: rect(0,0,0,0);
+		white-space: nowrap; border-width: 0;
+	}
+	.not-sr-only {
+		position: static; width: auto; height: auto; padding: 0;
+		margin: 0; overflow: visible; clip: auto; white-space: normal;
+	}
+}

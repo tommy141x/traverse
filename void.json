@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/void/schema.json",
+  "auth": {
+    "providers": ["discord"]
+  },
+  "routing": {
+    "fallbacks": {
+      "/*": "/index.html"
+    }
+  },
+  "inference": {
+    "appType": "void"
+  },
+  "worker": {
+    "compatibility_date": "2026-05-22"
+  }
+}
